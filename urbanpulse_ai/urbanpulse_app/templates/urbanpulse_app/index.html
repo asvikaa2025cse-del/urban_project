@@ -1,0 +1,344 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <meta name="description" content="UrbanPulse AI – Ask, simulate, and discover urban India's future with realtime analytics and AI-powered forecasting.">
+  <title>UrbanPulse AI Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{% static 'urbanpulse_app/css/styles.css' %}">
+  <script src="https://cdn.plot.ly/plotly-2.31.1.min.js"></script>
+</head>
+<body>
+
+<div class="page-shell">
+
+  <!-- ── Navbar ──────────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="#" class="navbar-brand">
+      <div class="navbar-logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <span class="navbar-title">Urban<span>Pulse</span> AI</span>
+    </a>
+    <div class="navbar-actions">
+      <div class="user-badge">
+        <div class="avatar">{{ user.username|first|upper }}</div>
+        {{ user.username }}
+      </div>
+      <a href="{% url 'logout' %}" class="logout-link" id="logout-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+          <polyline points="16 17 21 12 16 7"/>
+          <line x1="21" y1="12" x2="9" y2="12"/>
+        </svg>
+        Logout
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ────────────────────────────────────────── -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor">
+          <circle cx="5" cy="5" r="5"/>
+        </svg>
+        AI-Powered Urban Intelligence
+      </div>
+      <h1>UrbanPulse AI Dashboard</h1>
+      <p>Ask, simulate, and discover urban India's future with realtime analytics, AI-powered forecasting, and intelligent storytelling.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value">640+</div>
+          <div class="hero-stat-label">Districts Covered</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">2011</div>
+          <div class="hero-stat-label">Census Baseline</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">AI</div>
+          <div class="hero-stat-label">Powered Insights</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Section Label ───────────────────────────────── -->
+  <div class="section-label">Analytics Tools</div>
+
+  <!-- ── Main Grid ───────────────────────────────────── -->
+  <main class="content-grid">
+
+    <!-- Stress Score Card -->
+    <section class="card" id="stress-card">
+      <div class="card-header">
+        <div class="card-icon purple">🏙️</div>
+        <div>
+          <h2>Stress Score</h2>
+          <div class="card-description">Calculate urban stress index for any city</div>
+        </div>
+      </div>
+      <form id="stress-form" class="form-grid">
+        <label for="stress-city">City Name</label>
+        <input type="text" id="stress-city" placeholder="e.g. Mumbai, Delhi, Pune" required autocomplete="off">
+        <button type="submit" id="stress-submit-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          Get Stress Score
+        </button>
+      </form>
+    </section>
+
+    <!-- What-If Simulation Card -->
+    <section class="card" id="simulation-card">
+      <div class="card-header">
+        <div class="card-icon teal">⚡</div>
+        <div>
+          <h2>What-If Simulation</h2>
+          <div class="card-description">Simulate future urban scenarios instantly</div>
+        </div>
+      </div>
+      <form id="simulation-form" class="form-grid">
+        <label for="simulation-city">City Name</label>
+        <input type="text" id="simulation-city" placeholder="e.g. Pune, Bengaluru" required autocomplete="off">
+        <label for="simulation-population-change">Population Change (%)</label>
+        <input type="number" id="simulation-population-change" placeholder="e.g. 25" required>
+        <label for="simulation-housing-added">Housing Units Added</label>
+        <input type="number" id="simulation-housing-added" placeholder="e.g. 50000" required>
+        <button type="submit" id="simulation-submit-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          Run Simulation
+        </button>
+      </form>
+    </section>
+
+    <!-- Anomaly Detection Card -->
+    <section class="card" id="anomaly-card">
+      <div class="card-header">
+        <div class="card-icon rose">🔍</div>
+        <div>
+          <h2>Anomaly Detection</h2>
+          <div class="card-description">Find unusual patterns across urban datasets</div>
+        </div>
+      </div>
+      <p style="font-size:.875rem;color:var(--text-secondary);margin-bottom:18px;line-height:1.6;">
+        Automatically scans all city metrics to surface statistical outliers and unexpected trends in the census data.
+      </p>
+      <button id="anomalies-button" class="action-button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        Detect Anomalies
+      </button>
+    </section>
+
+    <!-- Chatbot Card -->
+    <section class="card" id="chatbot-card">
+      <div class="card-header">
+        <div class="card-icon emerald">🤖</div>
+        <div>
+          <h2>AI Chatbot</h2>
+          <div class="card-description">Ask anything about India's urban data</div>
+        </div>
+      </div>
+      <form id="chatbot-form" class="form-grid">
+        <label for="chatbot-query">Your Question</label>
+        <input type="text" id="chatbot-query" placeholder="e.g. Stress score for Delhi" required autocomplete="off">
+        <button type="submit" id="chatbot-submit-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+          Ask UrbanPulse
+        </button>
+      </form>
+      <div class="prompt-list">
+        <button type="button" class="example-button" data-sample="Stress score for Mumbai">💡 Stress score for Mumbai</button>
+        <button type="button" class="example-button" data-sample="Visualize housing units by district from census dataset">📊 Visualize housing units by district</button>
+        <button type="button" class="example-button" data-sample="Show a line chart for population trend from housing dataset">📈 Population trend from housing dataset</button>
+      </div>
+    </section>
+
+    <!-- Top Stressed Cities Card -->
+    <section class="card" id="ranking-card">
+      <div class="card-header">
+        <div class="card-icon amber">🏆</div>
+        <div>
+          <h2>Top Stressed Cities</h2>
+          <div class="card-description">Rank cities by urban stress index</div>
+        </div>
+      </div>
+      <form id="ranking-form" class="form-grid">
+        <label for="ranking-chart-type">Visualization Type</label>
+        <select id="ranking-chart-type">
+          <option value="bar">Bar Chart</option>
+          <option value="pie">Pie Chart</option>
+        </select>
+        <button type="submit" id="ranking-submit-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="20" x2="18" y2="10"/>
+            <line x1="12" y1="20" x2="12" y2="4"/>
+            <line x1="6" y1="20" x2="6" y2="14"/>
+          </svg>
+          Load Rankings
+        </button>
+      </form>
+    </section>
+
+    <!-- Compare Cities Card -->
+    <section class="card" id="compare-card">
+      <div class="card-header">
+        <div class="card-icon purple">⚖️</div>
+        <div>
+          <h2>Compare Cities</h2>
+          <div class="card-description">Side-by-side urban metrics comparison</div>
+        </div>
+      </div>
+      <form id="comparison-form" class="form-grid">
+        <label for="compare-city1">City 1</label>
+        <input type="text" id="compare-city1" placeholder="e.g. Mumbai" required autocomplete="off">
+        <label for="compare-city2">City 2</label>
+        <input type="text" id="compare-city2" placeholder="e.g. Pune" required autocomplete="off">
+        <label for="compare-chart-type">Chart Type</label>
+        <select id="compare-chart-type">
+          <option value="bar">Bar Chart</option>
+          <option value="pie">Pie Chart</option>
+        </select>
+        <button type="submit" id="compare-submit-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+          </svg>
+          Compare
+        </button>
+      </form>
+    </section>
+
+    <!-- Dataset Visualizer Card -->
+    <section class="card" style="grid-column: 1 / -1;" id="dataset-card">
+      <div class="card-header">
+        <div class="card-icon teal">📂</div>
+        <div>
+          <h2>Dataset Visualizer</h2>
+          <div class="card-description">Explore and visualize census datasets interactively</div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px;">
+        <div class="form-group">
+          <label for="dataset-select">Dataset</label>
+          <select id="dataset-select">
+            <option value="district_census">District Census 2011</option>
+            <option value="housing_hlpca">Housing HLPCA Full</option>
+            <option value="hlpca_columns">HLPCA Column Dictionary</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="dataset-max-rows">Top Rows to Use</label>
+          <input type="number" id="dataset-max-rows" min="50" max="5000" step="50" value="1000">
+        </div>
+        <div class="form-group">
+          <label for="dataset-x-field">X Field</label>
+          <select id="dataset-x-field">
+            <option value="">Auto select</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="dataset-y-field">Y Field</label>
+          <select id="dataset-y-field">
+            <option value="">Auto select</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="dataset-chart-type">Chart Type</label>
+          <select id="dataset-chart-type">
+            <option value="bar">Bar</option>
+            <option value="line">Line</option>
+            <option value="scatter">Scatter</option>
+            <option value="pie">Pie</option>
+            <option value="histogram">Histogram</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="margin-bottom:16px;">
+        <label style="font-size:.82rem;font-weight:600;color:var(--text-secondary);display:block;margin-bottom:8px;">Active Filters</label>
+        <div id="dataset-filters"></div>
+        <button type="button" id="add-dataset-filter" class="action-button secondary" style="margin-top:10px;max-width:160px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+          Add Filter
+        </button>
+      </div>
+
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <button type="submit" form="dataset-chart-form" id="dataset-viz-btn" style="flex:1;min-width:160px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+            <polyline points="17 6 23 6 23 12"/>
+          </svg>
+          Visualize Dataset
+        </button>
+        <button id="dataset-summary-button" class="action-button secondary" style="flex:1;min-width:160px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+          </svg>
+          Load Summary
+        </button>
+      </div>
+
+      <form id="dataset-chart-form" style="display:none;"></form>
+      <div id="dataset-preview" class="dataset-preview"></div>
+    </section>
+
+    <!-- Results Card -->
+    <section class="card result-card" id="results-card">
+      <div class="card-header">
+        <div class="card-icon emerald">📋</div>
+        <div>
+          <h2>Results</h2>
+          <div class="card-description">API responses and data output</div>
+        </div>
+      </div>
+      <div id="result-output"></div>
+      <div id="result-chart" class="chart" style="margin-top: 16px;">
+        <div id="result-chart-1" class="result-chart-item"></div>
+        <div id="result-chart-2" class="result-chart-item"></div>
+        <div id="result-chart-3" class="result-chart-item"></div>
+        <div id="result-chart-4" class="result-chart-item"></div>
+      </div>
+    </section>
+
+    <!-- Chart Card -->
+    <section class="card chart-card" id="chart-card">
+      <div class="card-header">
+        <div class="card-icon teal">📊</div>
+        <div>
+          <h2>Visualization</h2>
+          <div class="card-description">Interactive charts and graphs</div>
+        </div>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="{% static 'urbanpulse_app/js/dashboard.js' %}"></script>
+</body>
+</html>

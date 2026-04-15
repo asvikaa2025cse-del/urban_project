@@ -1,0 +1,418 @@
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\bson\son.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 5419
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 3177
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 6586
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2336
+"GET /api/stress/Mumbai/ HTTP/1.1" 200 573
+"GET /api/stress/Mumbai/ HTTP/1.1" 500 59
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 3177
+"POST /api/simulate/ HTTP/1.1" 201 8111
+"POST /api/simulate/ HTTP/1.1" 500 59
+"GET / HTTP/1.1" 200 5419
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 6586
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 3177
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2336
+"POST /api/simulate/ HTTP/1.1" 201 8115
+"POST /api/simulate/ HTTP/1.1" 500 59
+"GET / HTTP/1.1" 200 5419
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 5419
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /api/stress/mumbai/ HTTP/1.1" 200 573
+"GET /api/stress/mumbai/ HTTP/1.1" 500 59
+"POST /api/simulate/ HTTP/1.1" 201 8115
+"POST /api/simulate/ HTTP/1.1" 500 59
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\visualization_service.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\settings.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /accounts/login/?next=/ HTTP/1.1" 200 1313
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2596
+"GET / HTTP/1.1" 302 0
+"GET /accounts/login/?next=/ HTTP/1.1" 200 1313
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 3177
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2596
+- Broken pipe from ('127.0.0.1', 64680)
+"POST /accounts/login/?next=/ HTTP/1.1" 200 1781
+"POST /accounts/login/?next=/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 6192
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 6776
+Not Found: /api/stress/tamilnadu/
+"GET /api/stress/tamilnadu/ HTTP/1.1" 404 50
+Not Found: /api/stress/tamilnadu/
+"GET /api/stress/tamilnadu/ HTTP/1.1" 404 50
+Not Found: /api/stress/tamilnadu/
+"GET /api/stress/tamilnadu/ HTTP/1.1" 404 50
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 6889
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 3879
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 11777
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+Forbidden: /api/visualize/
+"POST /api/visualize/ HTTP/1.1" 403 45
+Forbidden: /api/visualize/
+"POST /api/visualize/ HTTP/1.1" 403 45
+Forbidden: /api/visualize/
+"POST /api/visualize/ HTTP/1.1" 403 45
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2707
+"GET / HTTP/1.1" 200 6993
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 12127
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"POST /api/visualize/ HTTP/1.1" 200 97239
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 15122
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 15716
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 20970
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"GET / HTTP/1.1" 200 15122
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2707
+"GET / HTTP/1.1" 200 15198
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 15767
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 21153
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2707
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2596
+"POST /api/chat/ HTTP/1.1" 200 637
+"POST /api/chat/ HTTP/1.1" 200 641
+"GET / HTTP/1.1" 200 15198
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 15824
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+Internal Server Error: /api/chat/
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 55, in wrapped_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 103, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py", line 146, in post
+    response_data = self._parse_query(query)
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py", line 197, in _parse_query
+    viz = CsvService.infer_visualization(query)
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py", line 259, in infer_visualization
+    return CsvService.generate_chart(dataset_key, x_field=x_field, y_field=y_field, chart_type=chart_type)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\services\csv_service.py", line 184, in generate_chart
+    chart_df = chart_df.groupby(x_field, as_index=False)[y_field].count()
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\util\_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\core\frame.py", line 10821, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<6 lines>...
+        dropna=dropna,
+    )
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\core\groupby\groupby.py", line 1095, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<4 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\core\groupby\grouper.py", line 896, in get_grouper
+    raise ValueError(f"Grouper for '{name}' not 1-dimensional")
+ValueError: Grouper for 'District Code' not 1-dimensional
+"POST /api/chat/ HTTP/1.1" 500 144929
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 21384
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2707
+Internal Server Error: /api/anomalies/
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 457, in get_attribute
+    return get_attribute(instance, self.source_attrs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 95, in get_attribute
+    instance = instance[attr]
+               ~~~~~~~~^^^^^^
+KeyError: 'anomaly_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 55, in wrapped_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 103, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py", line 66, in get
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 509, in to_representation
+    attribute = field.get_attribute(instance)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 490, in get_attribute
+    raise type(exc)(msg)
+KeyError: "Got KeyError when attempting to get a value for field `anomaly_type` on serializer `AnomalySerializer`.\nThe serializer field might be named incorrectly and not match any attribute or key on the `dict` instance.\nOriginal exception text was: 'anomaly_type'."
+"GET /api/anomalies/ HTTP/1.1" 500 130862
+"GET / HTTP/1.1" 200 15469
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 304 0
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 21754
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"GET /api/dataset-summary/?dataset=district_census HTTP/1.1" 200 52376
+"GET / HTTP/1.1" 200 15469
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 21384
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 21754
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2596
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"GET /api/top-stressed-cities/?chart_type=bar HTTP/1.1" 200 12320
+"POST /api/chat/ HTTP/1.1" 200 641
+"POST /api/simulate/ HTTP/1.1" 201 8113
+"GET /api/top-stressed-cities/?chart_type=pie HTTP/1.1" 200 12227
+Internal Server Error: /api/anomalies/
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 457, in get_attribute
+    return get_attribute(instance, self.source_attrs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 95, in get_attribute
+    instance = instance[attr]
+               ~~~~~~~~^^^^^^
+KeyError: 'anomaly_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 55, in wrapped_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 103, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\hack1\urbanpulse_ai\urbanpulse_app\views.py", line 66, in get
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\serializers.py", line 509, in to_representation
+    attribute = field.get_attribute(instance)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\fields.py", line 490, in get_attribute
+    raise type(exc)(msg)
+KeyError: "Got KeyError when attempting to get a value for field `anomaly_type` on serializer `AnomalySerializer`.\nThe serializer field might be named incorrectly and not match any attribute or key on the `dict` instance.\nOriginal exception text was: 'anomaly_type'."
+"GET /api/anomalies/ HTTP/1.1" 500 130862
+"GET /api/compare/?city1=Mumbai&city2=Pune&chart_type=bar HTTP/1.1" 200 7152
+"GET /api/top-stressed-cities/?chart_type=pie HTTP/1.1" 200 12227
+"POST /api/chat/ HTTP/1.1" 200 102
+Not Found: /api/stress/PUNJAB/
+"GET /api/stress/PUNJAB/ HTTP/1.1" 404 47
+"POST /api/simulate/ HTTP/1.1" 201 8113
+"GET /api/compare/?city1=Mumbai&city2=Pune&chart_type=pie HTTP/1.1" 200 7088
+"GET /api/dataset-summary/?dataset=district_census HTTP/1.1" 200 52376
+"GET /api/compare/?city1=Mumbai&city2=Pune&chart_type=pie HTTP/1.1" 200 7088
+"GET /api/top-stressed-cities/?chart_type=pie HTTP/1.1" 200 12227
+"GET / HTTP/1.1" 200 15469
+"GET /static/urbanpulse_app/css/styles.css HTTP/1.1" 200 21384
+"GET /static/urbanpulse_app/js/dashboard.js HTTP/1.1" 200 21754
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2596
+"GET /api/dataset-fields/?dataset=district_census HTTP/1.1" 200 52592
+"GET /api/stress/pune/ HTTP/1.1" 200 556
+"GET /api/stress/pune/ HTTP/1.1" 200 556
+"POST /api/simulate/ HTTP/1.1" 201 8115
+"GET /api/top-stressed-cities/?chart_type=pie HTTP/1.1" 200 12227
+"POST /api/simulate/ HTTP/1.1" 201 8115
+"GET /api/stress/pune/ HTTP/1.1" 200 556
+"POST /api/chat/ HTTP/1.1" 200 641
+"GET /api/top-stressed-cities/?chart_type=pie HTTP/1.1" 200 12227
+"POST /api/visualize/ HTTP/1.1" 200 97222
+"POST /api/visualize/ HTTP/1.1" 200 97239
+"POST /api/visualize/ HTTP/1.1" 200 97314
